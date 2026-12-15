@@ -8,7 +8,7 @@ devto: true
 bsky: |
   Windows showed a network drive as unavailable, then refused to remove it.
 
-  net use said the share was connected all along — with no drive letter attached. The "drive" was a phantom icon for a letter that was already released.
+  net use said the share was connected all along — with no drive letter attached. The "drive" was a phantom icon for a letter already released.
 
   Read the live connection before you trust Explorer.
 
